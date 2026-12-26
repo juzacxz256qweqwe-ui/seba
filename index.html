@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адвент-календарь 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ЭКРАН 1: КОНВЕРТ -->
+  <section id="envelope-screen" class="screen active">
+    <div class="envelope-wrapper">
+      <img src="images/envelope.jpg" alt="Конверт" id="envelope" class="envelope">
+      <p class="hint">Нажми на конверт ✉️</p>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: КАЛЕНДАРЬ -->
+  <section id="calendar-screen" class="screen">
+    <h1 class="title">Advent</h1>
+    <p class="subtitle">CALENDAR · 2026–2027</p>
+
+    <div id="calendar-grid" class="grid"></div>
+  </section>
+
+  <!-- ЭКРАН 3: ОТКРЫТКА -->
+  <section id="card-screen" class="screen">
+    <div class="card-wrapper">
+      <img src="images/card.jpg" alt="С Новым 2027 годом!" class="card">
+      <button id="close-card" class="btn">Закрыть</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
